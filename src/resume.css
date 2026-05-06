@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #ffffff;
+}
+
+.resume-container {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background: #ffffff;
+    min-height: 100vh;
+    padding: 24px 16px;
+    margin: 0;
+}
+
+.resume-card {
+    max-width: 900px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 14px;
+    border: 1px solid #e8eaed;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.header {
+    background: #101018;
+    color: white;
+    padding: 50px 36px;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 56px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: -1px;
+}
+
+.header p {
+    font-size: 16px;
+    opacity: 0.9;
+    font-weight: 400;
+    letter-spacing: 0.4px;
+}
+
+.section {
+    padding: 30px 36px;
+    border-bottom: 1px solid #f1f2f3;
+}
+
+.section:last-child {
+    border-bottom: none;
+}
+
+.section-summary {
+    padding-top: 28px;
+}
+
+.section-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.section.compact-section {
+    padding: 26px 36px;
+}
+
+.section h2 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #212121;
+    margin-bottom: 14px;
+    border-bottom: 2px solid #d8dbe2;
+    padding-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+.section-subtitle {
+    font-size: 14px;
+    margin-bottom: 12px;
+    color: #555;
+    font-style: italic;
+}
+
+.section p {
+    font-size: 15px;
+    color: #333;
+    line-height: 1.65;
+    margin-bottom: 10px;
+}
+
+.section ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.section ul li {
+    font-size: 15px;
+    color: #444;
+    margin-bottom: 10px;
+    padding-left: 22px;
+    position: relative;
+    line-height: 1.7;
+}
+
+.section ul li:before {
+    content: "▹";
+    position: absolute;
+    left: 0;
+    top: 3px;
+    color: #111;
+    font-size: 14px;
+}
+
+@media (max-width: 780px) {
+    .resume-card {
+        margin: 0 10px;
+    }
+
+    .section-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .header {
+        padding: 40px 24px;
+    }
+
+    .section {
+        padding: 24px 24px;
+    }
+
+    .resume-container {
+        padding: 20px 12px;
+    }
+
+    .header h1 {
+        font-size: 42px;
+    }
+}
